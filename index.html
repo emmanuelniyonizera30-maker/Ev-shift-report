@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EV Shift Report System</title>
+    <meta name="description" content="Mobile-first EV charging station shift report generator for operators in Rwanda with AI screenshot scanning, fleet account splitting, live Kinyarwanda calculations, and one-click WhatsApp report copy." />
+    <meta property="og:title" content="EV Shift Report System" />
+    <meta property="og:description" content="Mobile-first EV charging station shift report generator for operators in Rwanda with AI screenshot scanning, fleet account splitting, live Kinyarwanda calculations, and one-click WhatsApp report copy." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#FFD400" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="EV Report" />
+    <link rel="icon" type="image/png" href="/ev-logo-192-v3.png" />
+    <link rel="apple-touch-icon" href="/ev-apple-touch-v3.png" />
+    <link rel="preload" as="image" href="/ev-logo-192-v3.png" fetchpriority="high" />
+    <style>
+      @keyframes ev-spin { to { transform: rotate(360deg); } }
+    </style>
+  </head>
+  <body class="bg-[#F3F7F4] text-[#0D2118] antialiased selection:bg-emerald-200 selection:text-emerald-950">
+    <div id="root">
+      <div style="min-height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:#F3F7F4;font-family:system-ui,-apple-system,sans-serif;color:#0D2118;padding:24px;text-align:center;">
+        <div style="width:76px;height:76px;border-radius:18px;background:#FFD400;box-shadow:0 8px 24px rgba(13,33,24,0.12);overflow:hidden;display:flex;align-items:center;justify-content:center;">
+          <img src="/ev-logo-192-v3.png" alt="EV Report" width="76" height="76" decoding="sync" fetchpriority="high" style="display:block;width:76px;height:76px;" />
+        </div>
+        <div style="font-size:20px;font-weight:800;letter-spacing:-0.02em;">EV Report</div>
+        <div style="width:28px;height:28px;border:3px solid #D6E1DA;border-top-color:#059669;border-radius:50%;animation:ev-spin 0.7s linear infinite;"></div>
+        <div style="font-size:13px;font-weight:600;color:#4A6356;">Irafunguka...</div>
+        <div style="position:fixed;bottom:26px;left:0;right:0;display:flex;align-items:center;justify-content:center;">
+          <div aria-label="Created by Emmanuel" style="display:flex;align-items:center;gap:9px;">
+            <svg width="32" height="32" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="display:block;flex-shrink:0;">
+              <rect width="36" height="36" rx="10" fill="#0D2118"/>
+              <path d="M10 10H24L22.2 14H14.5V16.2H21.2L19.6 19.8H14.5V22H23.5L21.7 26H10V10Z" fill="#FFD400"/>
+              <path d="M26.5 7L22.5 14.5H26L23.5 21L29 12.8H25.8L26.5 7Z" fill="#10B981"/>
+            </svg>
+            <div style="display:flex;flex-direction:column;align-items:flex-start;line-height:1.05;text-align:left;">
+              <span style="font-size:8.5px;font-weight:700;letter-spacing:0.22em;text-transform:uppercase;color:#059669;">BY</span>
+              <span style="font-size:14px;font-weight:800;letter-spacing:0.14em;text-transform:uppercase;color:#0D2118;">EMMANUEL</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

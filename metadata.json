@@ -1,0 +1,6 @@
+{
+  "name": "EV Shift Report System",
+  "description": "Mobile-first EV charging station shift report generator for operators in Rwanda with AI screenshot scanning, fleet account splitting, live Kinyarwanda calculations, and one-click WhatsApp report copy.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
